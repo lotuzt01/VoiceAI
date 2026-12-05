@@ -1,0 +1,6 @@
+{
+  "name": "Suara Studio",
+  "description": "Ubah teks menjadi audio berkualitas studio dengan pilihan suara natural, gaya bicara, dan mode dialog dua pembicara.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
